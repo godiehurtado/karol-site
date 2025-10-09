@@ -24,9 +24,7 @@ import { NgOptimizedImage } from '@angular/common';
         <source src="/media/hero-1080.webm" type="video/webm" />
         <source src="/media/hero-1080.mp4" type="video/mp4" />
       </video>
-
       <div class="hero-overlay"></div>
-
       <div class="container hero-grid">
         <div style="display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center">
           <!-- Texto -->
@@ -42,7 +40,6 @@ import { NgOptimizedImage } from '@angular/common';
               <a class="btn outline" routerLink="/casos">Ver casos</a>
             </div>
           </div>
-
           <!-- Panel de perfil integrado -->
           <div class="hero-media" reveal="right" [revealDelay]="160">
             <div class="profile-panel">
@@ -55,7 +52,6 @@ import { NgOptimizedImage } from '@angular/common';
                   <li>📈 Growth & Paid</li>
                 </ul>
               </div>
-
               <!-- retrato integrado -->
               <img
                 ngSrc="/media/karol-portrait-1200x1800.jpg"
@@ -66,12 +62,10 @@ import { NgOptimizedImage } from '@angular/common';
                 priority
               />
             </div>
-
             <!-- micro-confianza -->
             <div class="trust">
               <span class="chip">Consultorías 1:1</span>
-              <span class="chip">Planes trimestrales</span>
-              <span class="chip">Workshops</span>
+              <span class="chip">Planes trimestrales</span> <span class="chip">Workshops</span>
             </div>
           </div>
         </div>
